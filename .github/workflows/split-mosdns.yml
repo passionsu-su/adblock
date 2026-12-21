@@ -17,7 +17,7 @@ jobs:
         run: |
           set -e
           mkdir -p mosdns
-          curl -fsSL https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmosdns.txt -o /tmp/all.txt
+          curl -fsSL https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockmosdns.txt -o /tmp/all.txt
           grep -v '^#' /tmp/all.txt | grep -v '^[[:space:]]*$' > /tmp/clean.txt
           n=$(wc -l < /tmp/clean.txt)
           if [ "$n" -lt 50000 ]; then echo "规则太少($n)，跳过"; exit 0; fi
