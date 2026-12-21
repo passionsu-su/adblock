@@ -234,7 +234,7 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmihomo.mrs
+    url: https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockmihomo.mrs
     path: ./ruleset/cn-ads.mrs
     interval: 86400
 
@@ -274,7 +274,7 @@ rule-providers:
   #   type: http
   #   behavior: domain
   #   format: mrs
-  #   url: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmihomolite.mrs
+  #   url: https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockmihomolite.mrs
   #   path: ./ruleset/cn-ads-lite.mrs
   #   interval: 86400
 
@@ -471,13 +471,13 @@ rules:
       var DATA = {
         adguard: [
           { title: "推荐组合", note: "4 条足够", rec: true, rows: [
-            ["217heidai 合并版 DNS 规则", ["推荐", "国内"], "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdns.txt"],
+            ["217heidai 合并版 DNS 规则", ["推荐", "国内"], "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt"],
             ["anti-AD", ["推荐", "国内"], "https://anti-ad.net/adguard.txt"],
             ["AdGuard 官方 DNS 过滤器", ["推荐"], "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"],
             ["HaGeZi Pro", ["推荐"], "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt"]
           ]},
           { title: "DNS 级", note: "AdGuard Home / AdGuard DNS / 客户端 DNS 过滤", rows: [
-            ["217heidai Lite（只含国内常用，体积小，适合路由器）", [], "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt"],
+            ["217heidai Lite（只含国内常用，体积小，适合路由器）", [], "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdnslite.txt"],
             ["anti-AD GitHub 源（anti-ad.net 打不开时用）", [], "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt"],
             ["HaGeZi Ultimate", ["激进"], "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/ultimate.txt"],
             ["OISD Big", [], "https://big.oisd.nl"],
@@ -497,7 +497,7 @@ rules:
             ["NoCoin 挖矿脚本拦截", [], "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/nocoin.txt"]
           ]},
           { title: "浏览器级", note: "含元素隐藏，AdGuard App / 浏览器扩展用；AdGuard Home 里只生效域名部分", rows: [
-            ["217heidai 完整版", ["浏览器"], "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockfilters.txt"],
+            ["217heidai 完整版", ["浏览器"], "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockfilters.txt"],
             ["GOODBYEADS 完整版", ["浏览器", "国内"], "https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/adblock.txt"],
             ["Cats-Team AdRules ABP", ["浏览器"], "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock_plus.txt"],
             ["anti-AD EasyList 版", ["浏览器"], "https://anti-ad.net/easylist.txt"],
@@ -510,14 +510,14 @@ rules:
         ],
         clash: [
           { title: "推荐组合", note: "完整配置里默认开启", rec: true, rows: [
-            ["cn-ads · 217heidai 合并规则（国内友好）", ["mrs"], "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmihomo.mrs"],
+            ["cn-ads · 217heidai 合并规则（国内友好）", ["mrs"], "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockmihomo.mrs"],
             ["reject_non_ip · Sukka 非 IP 类", [], "https://ruleset.skk.moe/Clash/non_ip/reject.txt"],
             ["reject_domainset · Sukka 域名集", [], "https://ruleset.skk.moe/Clash/domainset/reject.txt"],
             ["reject_ip · Sukka IP 类", ["放 MATCH 前"], "https://ruleset.skk.moe/Clash/ip/reject.txt"],
             ["app-ads · blackmatrix7 Advertising（App 广告，带关键词）", [], "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Advertising/Advertising.yaml"]
           ]},
           { title: "可选", note: "按需去掉注释", rows: [
-            ["cn-ads-lite · 217heidai Lite，路由器/低内存设备用", ["mrs"], "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmihomolite.mrs"],
+            ["cn-ads-lite · 217heidai Lite，路由器/低内存设备用", ["mrs"], "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockmihomolite.mrs"],
             ["anti-ads · anti-AD（anti-ad.net 有 Cloudflare 验证）", [], "https://anti-ad.net/clash.yaml"],
             ["anti-ads · anti-AD GitHub 源（拉不到时用）", [], "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-clash.yaml"],
             ["privacy · blackmatrix7 隐私追踪", [], "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Privacy/Privacy.yaml"],
@@ -548,14 +548,14 @@ rules:
           { title: "推荐组合", note: "粘到 [Rule] 段最前", rec: true, rule: true, rows: [
             ["Sukka 非 IP 类", [], "RULE-SET,https://ruleset.skk.moe/List/non_ip/reject.conf,REJECT"],
             ["Sukka 域名集", [], "DOMAIN-SET,https://ruleset.skk.moe/List/domainset/reject.conf,REJECT"],
-            ["217heidai 合并规则（国内友好）", [], "DOMAIN-SET,https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblocksurge.list,REJECT"],
+            ["217heidai 合并规则（国内友好）", [], "DOMAIN-SET,https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblocksurge.list,REJECT"],
             ["blackmatrix7 Shadowrocket 广告", [], "RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Advertising/Advertising.list,REJECT"]
           ]},
           { title: "IP 类", note: "放在 FINAL 前，属于推荐组合", rec: true, rule: true, rows: [
             ["Sukka IP 类", [], "RULE-SET,https://ruleset.skk.moe/List/ip/reject.conf,REJECT"]
           ]},
           { title: "可选", note: "原文件里已注释", rule: true, rows: [
-            ["217heidai Lite", [], "DOMAIN-SET,https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblocksurgelite.list,REJECT"],
+            ["217heidai Lite", [], "DOMAIN-SET,https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblocksurgelite.list,REJECT"],
             ["anti-AD 域名集", ["二选一"], "DOMAIN-SET,https://anti-ad.net/surge2.txt,REJECT"],
             ["anti-AD 规则版", ["二选一"], "RULE-SET,https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt,REJECT"],
             ["blackmatrix7 广告 Lite", [], "RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/AdvertisingLite/AdvertisingLite.list,REJECT"],

@@ -5,7 +5,7 @@
 
 ## ---- 推荐组合（4 条足够） ----
 # [推荐][国内] 217heidai 合并版 DNS 规则
-https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdns.txt
+https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdns.txt
 # [推荐][国内] anti-AD
 https://anti-ad.net/adguard.txt
 # [推荐] AdGuard 官方 DNS 过滤器
@@ -15,7 +15,7 @@ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt
 
 ## ---- DNS 级（AdGuard Home / AdGuard DNS / 客户端 DNS 过滤）----
 # 217heidai Lite（只含国内常用，体积小，适合路由器）
-https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdnslite.txt
+https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockdnslite.txt
 # anti-AD GitHub 源（anti-ad.net 打不开时用）
 https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt
 # HaGeZi Ultimate [激进]
@@ -53,7 +53,7 @@ https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/nocoin.tx
 
 ## ---- 浏览器级（含元素隐藏，AdGuard App / 浏览器扩展用，AdGuard Home 里加了也只生效域名部分）----
 # 217heidai 完整版
-https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockfilters.txt
+https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockfilters.txt
 # GOODBYEADS 完整版 [国内]
 https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/adblock.txt
 # Cats-Team AdRules ABP

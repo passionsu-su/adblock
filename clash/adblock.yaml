@@ -10,7 +10,7 @@ rule-providers:
     type: http
     behavior: domain
     format: mrs
-    url: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmihomo.mrs
+    url: https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockmihomo.mrs
     path: ./ruleset/cn-ads.mrs
     interval: 86400
 
@@ -50,7 +50,7 @@ rule-providers:
   #   type: http
   #   behavior: domain
   #   format: mrs
-  #   url: https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmihomolite.mrs
+  #   url: https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockmihomolite.mrs
   #   path: ./ruleset/cn-ads-lite.mrs
   #   interval: 86400
 
